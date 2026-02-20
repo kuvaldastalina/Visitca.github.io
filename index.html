@@ -1,0 +1,266 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка | Ваше Имя</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка с именем и фото -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Ваше фото" class="profile-img">
+                <h1>Дамский угодник 217</h1>
+                <p class="tagline">Frontend разработчик</p>
+                <p class="header-description">Создаю современные веб-приложения и цифровые решения</p>
+                <a href="#contact" class="cta-button">Связаться со мной</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Навигация -->
+    <nav id="main-nav">
+        <div class="container nav-container">
+            <a href="#about" class="nav-link">Обо мне</a>
+            <a href="#skills" class="nav-link">Навыки</a>
+            <a href="#portfolio" class="nav-link">Портфолио</a>
+            <a href="#experience" class="nav-link">Опыт</a>
+            <a href="#contact" class="nav-link">Контакты</a>
+        </div>
+    </nav>
+
+    <!-- Основное содержание -->
+    <main class="container">
+        <!-- Секция "Обо мне" -->
+        <section id="about" class="section">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Привет! Я Максим</h3>
+                    <p>?</P>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Завершенных проектов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Лет опыта</span>
+                        </div>
+                        <!--<div class="stat-item">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Довольных клиентов</span>
+                        </div>-->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Навыки" -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Мои навыки</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend</h3>
+                    <p>Python, Php</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <!--<h3>Мобильная разработка</h3>
+                    <p>React Native, Progressive Web Apps, адаптивная верстка</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 75%"></div>
+                    </div>-->
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Портфолио" -->
+        <!--<section id="portfolio" class="section">
+            <h2 class="section-title">Портфолио</h2>
+            <div class="portfolio-container">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link">Подробнее</a>
+                        </div>
+                    </div>
+                    <h3>Корпоративный портал</h3>
+                    <p>Разработка комплексного портала для управления бизнес-процессами крупной компании</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link">Подробнее</a>
+                        </div>
+                    </div>
+                    <h3>Интернет-магазин</h3>
+                    <p>Создание полнофункционального e-commerce решения с системой управления заказами</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Express</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link">Подробнее</a>
+                        </div>
+                    </div>
+                    <h3>Мобильное приложение</h3>
+                    <p>Разработка кроссплатформенного приложения для заказа услуг и онлайн-оплат</p>
+                    <div class="portfolio-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Redux</span>
+                    </div>
+                </div>
+            </div>
+        </section>-->
+
+        <!-- Секция "Опыт работы" -->
+       <!-- <section id="experience" class="section">
+            <h2 class="section-title">Опыт работы</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2021 - настоящее время</div>
+                    <div class="timeline-content">
+                        <h3>Senior Fullstack Developer</h3>
+                        <p class="company">Tech Solutions Inc.</p>
+                        <p>Разработка архитектуры крупных веб-приложений, руководство командой разработчиков, внедрение современных практик разработки.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2019 - 2021</div>
+                    <div class="timeline-content">
+                        <h3>Fullstack Developer</h3>
+                        <p class="company">Digital Agency "ВебПро"</p>
+                        <p>Создание веб-приложений для клиентов из разных отраслей, интеграция с внешними API, оптимизация производительности.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2017 - 2019</div>
+                    <div class="timeline-content">
+                        <h3>Frontend Developer</h3>
+                        <p class="company">Startup "Инновация"</p>
+                        <p>Разработка пользовательских интерфейсов, создание компонентной архитектуры, работа с дизайнерами над UX/UI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>-->
+
+        <!-- Секция "Контакты" -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>alex.petrov@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <p>+7 (999) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Адрес</h3>
+                            <p>Санкт-Петербург, Россия</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Напишите мне</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Ваше сообщение" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Максим Копытенко</h2>
+                    <p>Fullstack разработчик</p>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+                
+                <div class="footer-nav">
+                    <a href="#about">Обо мне</a>
+                    <a href="#skills">Навыки</a>
+                    <a href="#portfolio">Портфолио</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Максим Копытенко. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
